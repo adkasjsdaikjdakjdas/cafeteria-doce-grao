@@ -1,0 +1,67 @@
+
+[
+  {
+    "id": 1,
+    "nome": "Café Espresso",
+    "categoria": "Cafés",
+    "preco": 6.5,
+    "emoji": "☕",
+    "descricao": "Café intenso e aromático, preparado na hora."
+  },
+  {
+    "id": 2,
+    "nome": "Cappuccino Cremoso",
+    "categoria": "Cafés",
+    "preco": 11.9,
+    "emoji": "🥛",
+    "descricao": "Espresso, leite vaporizado e espuma cremosa."
+  },
+  {
+    "id": 3,
+    "nome": "Mocha da Casa",
+    "categoria": "Cafés",
+    "preco": 13.5,
+    "emoji": "🍫",
+    "descricao": "Café com chocolate e leite, finalizado com espuma."
+  },
+  {
+    "id": 4,
+    "nome": "Croissant de Queijo",
+    "categoria": "Lanches",
+    "preco": 10.9,
+    "emoji": "🥐",
+    "descricao": "Massa folhada crocante com recheio de queijo."
+  },
+  {
+    "id": 5,
+    "nome": "Pão de Queijo",
+    "categoria": "Lanches",
+    "preco": 8.5,
+    "emoji": "🧀",
+    "descricao": "Porção quentinha com seis unidades."
+  },
+  {
+    "id": 6,
+    "nome": "Bolo de Chocolate",
+    "categoria": "Doces",
+    "preco": 12,
+    "emoji": "🍰",
+    "descricao": "Fatia de bolo fofinho com cobertura de chocolate."
+  },
+  {
+    "id": 7,
+    "nome": "Cheesecake de Frutas",
+    "categoria": "Doces",
+    "preco": 14.5,
+    "emoji": "🍓",
+    "descricao": "Cheesecake cremoso com calda de frutas vermelhas."
+  },
+  {
+    "id": 8,
+    "nome": "Chá Gelado",
+    "categoria": "Bebidas",
+    "preco": 8,
+    "emoji": "🧋",
+    "descricao": "Chá refrescante servido bem gelado."
+  }
+]
